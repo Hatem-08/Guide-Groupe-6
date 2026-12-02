@@ -51,21 +51,21 @@ const FICHES = [
     titre: "Mieux organiser son quotidien",
     categorie: "Vie pratique",
     texte: "Préparez chaque soir une petite liste de trois priorités pour le lendemain. Cela vous aidera à mieux gérer votre temps et à commencer la journée plus sereinement.",
-    auteur: "selima"
+    auteur: "Selima"
   },
 
  {
     titre: "Réduire le stress en 5 minutes",
     categorie: "Bien-être",
     texte: "Fermez les yeux et respirez profondément : inspirez par le nez pendant 4 secondes, bloquez votre souffle 4 secondes, puis expirez lentement par la bouche pendant 6 secondes. Répétez ce cycle quatre fois pour calmer votre esprit.",
-    auteur: "selima"
+    auteur: "Selima"
   },
 
   {
     titre: "Faire des économies au quotidien",
     categorie: "Bons plans",
     texte: "Comparez les prix de plusieurs magasins avant d'acheter et profitez des promotions sur les produits que vous utilisez régulièrement. Pensez aussi à préparer une liste de courses pour éviter les achats impulsifs.",
-    auteur: "selima"
+    auteur: "Selima"
   },
 
   {
@@ -79,7 +79,7 @@ const FICHES = [
     titre: "Adopter de bonnes habitudes écologiques",
     categorie: "Vie pratique",
     texte: "Utilisez une gourde réutilisable et privilégiez les sacs en tissu pour réduire les déchets au quotidien. De petits gestes simples peuvent contribuer à protéger l'environnement et à économiser de l'argent.",
-    auteur: "selima"
+    auteur: "Selima"
   },
 
   {
@@ -90,20 +90,20 @@ const FICHES = [
   },
 
   {
-    titre: " ma première fiche",
+    titre: " Ma première fiche",
     categorie: "Vie pratique",
     texte: "Un conseil utile, en une ou deux phrases.",
     auteur: "Amna"
   },
 
   {
-    titre: "ma deuxième fiche",
+    titre: "Ma deuxième fiche",
     categorie: "Bons plans",
     texte: "Un autre conseil.",
     auteur: "Amna"
   },
 {
-    titre: "ma 3 fiche",
+    titre: "Ma troisième fiche",
     categorie: "Bons plans",
     texte: "Un autre conseil.",
     auteur: "Amna"
@@ -146,21 +146,21 @@ const FICHES = [
     titre: "Bien organiser sa journée",
     categorie: "Vie pratique",
     texte: "Planifie tes tâches importantes à l’avance et garde un peu de temps pour te reposer.",
-    auteur: "cyrine"
+    auteur: "Cyrine"
   },
 
   {
     titre: "Profiter des bonnes affaires",
     categorie: "Bons plans",
     texte: "Compare les prix avant d’acheter et profite des promotions pour faire des économies.",
-    auteur: "cyrine"
+    auteur: "Cyrine"
   },
 
    {
     titre: "Une méthode pour bien réviser",
-    categorie: "etude",
+    categorie: "Études",
     texte: "Travaille dans un endroit calme et fais des pauses régulières pour rester concentré.",
-    auteur: "cyrine"
+    auteur: "Cyrine"
   },
 
   {
@@ -185,7 +185,7 @@ const FICHES = [
   },
 
   {
-    titre: "Evenement",
+    titre: "Évènement",
     categorie: "Bons plans",
     texte: "Participez aux plusieurs évènements que les clubs Dauphine organisent",
     auteur: "Khadija"
@@ -202,8 +202,8 @@ const FICHES = [
 
   {
     titre: "Soyez à jour",
-    categorie: "Etude",
-    texte: "Essayez de ne pas tout laisser à la dernière minute. Révisez vos cours le même jour de la séance voire la même semaine. être a jour aide a gérer le stress",
+    categorie: "Études",
+    texte: "Essayez de ne pas tout laisser à la dernière minute. Révisez vos cours le même jour de la séance, voire la même semaine. Être a jour aide a gérer le stress",
     auteur: "Khadija"
   },
 
@@ -219,7 +219,7 @@ const FICHES = [
     titre: "Le distributeur du deuxième",
     categorie: "Vie pratique",
     texte: "Il rend la monnaie. Celui du rez-de-chaussée, non.",
-    auteur: "amna"
+    auteur: "Amna"
   },
 
     {
@@ -232,15 +232,15 @@ const FICHES = [
   {
     titre: "Créer des amitiés",
     categorie: "Vie Estudiantine",
-    texte: "N'ayez pas peur de prendre la premiere initiative.",
-    auteur: "selima"
+    texte: "N'ayez pas peur de prendre la première initiative.",
+    auteur: "Selima"
 
   },
     {
     titre: "Le distributeur du deuxième",
     categorie: "Vie pratique",
     texte: "Il rend la monnaie. Celui du rez-de-chaussée, non.",
-    auteur: "cyrine"
+    auteur: "Cyrine"
   },
     {
     titre: "Ne paniquez pas",
@@ -250,10 +250,10 @@ const FICHES = [
   },
 
  {
-    titre: "soyez à jour",
+    titre: "Soyez à jour",
     categorie: "Côté académique",
     texte: "il faut etre à jour pour bien réussir les devoirs",
-    auteur: "selima"
+    auteur: "Selima"
   },
 
   {
@@ -262,10 +262,12 @@ const FICHES = [
     texte: "Il rend la monnaie. Celui du rez-de-chaussée, non.",
     auteur: "Neziha"
   },
-  {titre: "Mieux memoriser ses cours" ,
-   categorie:"Etudes",
-   texte:"Utilisez des fiches de révision, des exemples concrets et des exercices pour mieux retenir les informations.",
-   auteur: "cyrine"
+
+  {
+   titre: "Mieux memoriser ses cours" ,
+   categorie: "Etudes",
+   texte: "Utilisez des fiches de révision, des exemples concrets et des exercices pour mieux retenir les informations.",
+   auteur: "Cyrine"
   },
 
 
