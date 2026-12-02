@@ -85,14 +85,14 @@ const FICHES = [
   },
 
   {
-    titre: " ma première fiche",
+    titre: " Ma première fiche",
     categorie: "Vie pratique",
     texte: "Un conseil utile, en une ou deux phrases.",
     auteur: "Amna"
   },
 
   {
-    titre: "ma deuxième fiche",
+    titre: "Ma deuxième fiche",
     categorie: "Bons plans",
     texte: "Un autre conseil.",
     auteur: "Amna"
@@ -158,21 +158,21 @@ const FICHES = [
     titre: "Bien organiser sa journée",
     categorie: "Vie pratique",
     texte: "Planifie tes tâches importantes à l’avance et garde un peu de temps pour te reposer.",
-    auteur: "cyrine"
+    auteur: "Cyrine"
   },
 
   {
     titre: "Profiter des bonnes affaires",
     categorie: "Bons plans",
     texte: "Compare les prix avant d’acheter et profite des promotions pour faire des économies.",
-    auteur: "cyrine"
+    auteur: "Cyrine"
   },
 
   {
     titre: "Une méthode pour bien réviser",
-    categorie: "etude",
+    categorie: "Études",
     texte: "Travaille dans un endroit calme et fais des pauses régulières pour rester concentré.",
-    auteur: "cyrine"
+    auteur: "Cyrine"
   },
 
   {
@@ -197,7 +197,7 @@ const FICHES = [
   },
     
   {
-    titre: "Evenement",
+    titre: "Évènement",
     categorie: "Bons plans",
     texte: "Participez aux plusieurs évènements que les clubs Dauphine organisent",
     auteur: "Khadija"
@@ -244,7 +244,7 @@ const FICHES = [
     titre: "Etre à jour",
     categorie: "Côté académique",
     texte: "il faut etre à jour pour bien réussir les devoirs",
-    auteur: "selima"
+    auteur: "Selima"
   },
 
   {
